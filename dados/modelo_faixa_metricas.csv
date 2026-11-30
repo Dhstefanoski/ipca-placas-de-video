@@ -1,4 +1,4 @@
 modelo,f1_macro_cv,acuracia_teste,f1_macro_teste
-Random Forest,0.933,0.929,0.93
-Regressão logística,0.868,0.855,0.842
-Classe majoritária (linha de base),0.255,0.619,0.255
+Random Forest,0.939,0.928,0.928
+Regressão logística,0.861,0.87,0.864
+Classe majoritária (linha de base),0.255,0.618,0.255
