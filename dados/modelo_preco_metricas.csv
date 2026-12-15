@@ -1,6 +1,6 @@
 modelo,mae_cv_log,mae_teste,rmse_teste,mape_teste,r2_teste
-Gradient Boosting + chip,0.1928,1093.65,2518.93,29.3,0.82
-Gradient Boosting,0.2004,1141.84,2474.02,33.5,0.827
-Random Forest,0.2069,1262.46,3170.74,29.3,0.715
-Regressão Ridge,0.3242,1782.14,3072.5,37.1,0.733
-Média (linha de base),0.426,3645.2,6478.96,112.3,-0.188
+Gradient Boosting + chip,0.1928,1105.48,2513.8,29.4,0.821
+Gradient Boosting,0.2004,1153.01,2470.11,33.5,0.827
+Random Forest,0.2069,1272.11,3163.18,29.3,0.717
+Regressão Ridge,0.3241,1795.66,3089.23,37.0,0.73
+Média (linha de base),0.426,3660.87,6489.08,112.6,-0.191
